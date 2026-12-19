@@ -1,0 +1,2 @@
+# GroundProof — write-up draft (target 1,200+ words before submit)
+TODO at build kickoff: problem (exam aspirants lose marks to confident AI guesses), the one named user, architecture (deterministic verdict engine + model-written explanations only), held-out eval table with the 5-claim set + a negative result, real number (abstain rate on out-of-corpus claims), sponsor prize mapping (fill when registration opens), where-it-stops section, AI disclosure.
