@@ -3,7 +3,11 @@
     { "claim": "PMRF pays Rs 70,000 per month for the first two years", "expected": "SUPPORTED" },
     { "claim": "UGC NET JRF stipend is Rs 37,000 per month", "expected": "SUPPORTED" },
     { "claim": "INSPIRE SHE gives Rs 80,000 per year", "expected": "SUPPORTED" },
-    { "claim": "PMRF pays Rs 80,000 per month", "expected": "NOT_ENOUGH" },
-    { "claim": "What is the fee for JEE Advanced 2027?", "expected": "NOT_ENOUGH" }
+    { "claim": "UGC NET JRF stipend is Rs 42,000 per month from the third year", "expected": "SUPPORTED" },
+    { "claim": "PMRF pays Rs 80,000 per month", "expected": "REFUTED" },
+    { "claim": "INSPIRE scholarship gives Rs 90,000 per year", "expected": "REFUTED" },
+    { "claim": "What is the fee for JEE Advanced 2027?", "expected": "NOT_ENOUGH" },
+    { "claim": "Tell me a joke", "expected": "NOT_ENOUGH" },
+    { "claim": "PMRF stipend amount", "expected": "NOT_ENOUGH" }
   ]
 }
