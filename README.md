@@ -4,6 +4,21 @@
 
 For **Future AGI Hacks** (register by Dec 31, submit by Jan 7, 2027). Track: agent reliability / hallucination resistance.
 
+
+## Setup (run it yourself)
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+# production:
+npm run build && npm start
+```
+
+Requires Node 18+. No API keys, no accounts: the verdict engine is deterministic and the corpus ships in the repo (data/sources.json). Check a claim via the UI or POST /api/check with {"claim": "..."}.
+
+## Eval
+Held-out claims live in eval/claims.json (SUPPORTED / REFUTED / NOT_ENOUGH cases, including contradicted figures and off-corpus questions). Current run: 9/9 as designed.
+
 ## Named user
 UPSC/competitive-exam aspirants checking facts they're about to write in an exam answer — one wrong "fact" can cost a year. (Secondary: journalists and students citing sources.)
 
