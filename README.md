@@ -41,3 +41,12 @@ Model: [chosen at build]; used only to draft explanation text for a verdict the 
 
 ## Stack (free tiers only)
 Next.js + Vercel free · corpus JSON in repo · Streamlit fallback if Vercel blocks. Sponsor prize mapping set at build kickoff.
+
+## TrajectDB trajectories (new)
+
+GroundProof now runs on **TrajectDB** (Future AGI) — the open-source agent-observability database announced at Future AGI Hacks as its own track.
+
+- Every check is recorded as a replayable, branchable **trajectory**: parse-claim → retrieval → verdict (+ handoff) spans, with sources, confidence and the abstain/handoff captured as span attributes.
+- The **Trajectory log** panel lets you replay any past run, branch from it with a re-run (the re-run is linked to its parent), and search your history.
+- **Export .tdb**: the whole history downloads as a portable, single-file TrajectDB snapshot.
+- Runs fully in your browser via the official `@future-agi/trajectdb-edge` v1.12.0 WASM build (vendored, zero-dependency SDK); the store persists in IndexedDB. Nothing leaves your device.
