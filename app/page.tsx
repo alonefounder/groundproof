@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { check } from "@/lib/checker";
 
 type CheckResult = {
   verdict: "SUPPORTED" | "REFUTED" | "NOT_ENOUGH";
@@ -26,12 +27,7 @@ export default function Page() {
     setBusy(true);
     setResult(null);
     try {
-      const res = await fetch("/api/check", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ claim: text }),
-      });
-      setResult(await res.json());
+      setResult(check(text));
     } catch {
       setResult(null);
     } finally {
